@@ -1,0 +1,9 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # إذا الطلب مش داخل public
+    RewriteCond %{REQUEST_URI} !^/public/
+
+    # حوّل الطلب إلى public
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
