@@ -711,7 +711,7 @@
 
         // ====== تعريف API_BASE كمتغير عمومي ======
         // غيّر الرابط حسب عنوان الخادم الفعلي (يفضل HTTPS بعد تفعيل SSL)
-        const API_BASE = 'https://zaid-70004.wasmer.app/api'; // غيّر إلى https:// بعد تفعيل SSL
+        const API_BASE = 'https://antico.wasmer.app/api'; // غيّر إلى https:// بعد تفعيل SSL
 
         // ====== Helpers ======
         function pad(n) {
